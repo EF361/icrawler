@@ -107,4 +107,4 @@ This software respects ethical crawling standards. Use this tool responsibly and
 
 ---
 
-Built and maintained with ❤️ by [Alicia Goh (EF361)](https://github.com/EF361).
+Built and maintained with ❤️ by [Jiro (EF361)](https://github.com/EF361).
